@@ -1,0 +1,213 @@
+// "use client";
+// import React from "react";
+// import styles from "@/app/styles/landingpage.module.scss";
+// import Image from "next/image";
+// import { CarouselFunc } from "../Carousel";
+// import { BsCheck2Circle } from "react-icons/bs";
+// import Autoplay from "embla-carousel-autoplay";
+// import WeOfferImg from '../../../public/images/we_offer.png';
+// import CourseCrads from "./CourseCrads";
+// import TopEducatorCarousel from "../TopEducatorCarousel";
+
+// const LandingPage = () => {
+  
+//   return (
+//     <div className={styles.main}>
+//       {/* Front Page */}
+//       <div className={styles.container}>
+//         <div className={styles.content}>
+//           <h2>
+//             Intern with <span className={styles.headingspan}>AIFHorizon</span>
+//           </h2>
+//           <p>Your Skill Stack decides Your Career Growth</p>
+
+//           <div className={styles.hiddenOnMobile}>
+//             <p className="text-blue-700 text-sm">
+//               Get Internship Certificate in:
+//             </p>
+//             <ul className="">
+//               <li>Full Stack Development</li>
+//               <li>Software Development</li>
+//               <li>Digital Marketing</li>
+//               <li>Data Science</li>
+//             </ul>
+//           </div>
+//           <button className={styles.buttonRegister}>
+//             Register for Internship
+//           </button>
+//         </div>
+
+//         <div className={styles.image}>
+//           <img
+//             src="https://stackskool.com/wp-content/uploads/2024/05/Header-left-image.png"
+//             alt="Internship"
+//           />
+
+//           {/* <Image
+//       src="https://stackskool.com/wp-content/uploads/2024/05/Header-left-image.png"
+//       alt="Internship"
+//       width={800}
+//       height={500}
+//     /> */}
+
+//           <button className={styles.buttonRegister_mobile_mobile_view}>
+//             Register for Internship
+//           </button>
+//         </div>
+//       </div>
+
+//       {/* Crousal */}
+//       <div className={styles.curusal_div}>
+//         <h1 className={styles.curusalHeading}>Our Professionals work at​</h1>
+//         <CarouselFunc />
+//       </div>
+
+//       {/* Intern with Internships & Courses */}
+//       <h2 className="text-3xl font-bold text-center mt-20 mb-3">
+//         Intern with <span className="bg-blue-800 ">Internships & Courses</span>{" "}
+//       </h2>
+//       <CourseCrads />
+
+//       {/*Key Takeaways we offer section  */}
+//       <div className="text-center mt-20 mb-8">
+//         <h2 className="font-semibold text-3xl">Key Takeaways we offer</h2>
+//         <p className="text-sm">
+//           Learn various aspects of full-stack development and discover diverse
+//           career opportunities as a front-end developer,
+//         </p>
+//         <p className="text-sm">
+//           full-stack developer, back-end developer, and more
+//         </p>
+//       </div>
+
+//       <section className={styles.KeyTakeawaysSection}>
+//         <div className={styles.takeawayItems}>
+//           <div className={styles.takeawayCard}>
+//             <BsCheck2Circle className={styles.Circle_Icon} />
+//             <h3>Industry Mentorship</h3>
+//             <p>Network with industry experts and get mentored by them</p>
+//           </div>
+//           <div className={styles.takeawayCard}>
+//             <BsCheck2Circle className={styles.Circle_Icon} />
+//             <h3>Career Growth</h3>
+//             <p>Get opportunities to elevate and fast track your career</p>
+//           </div>
+//           <div className={styles.takeawayCard}>
+//             <BsCheck2Circle className={styles.Circle_Icon} />
+//             <h3>Mock Interviews</h3>
+//             <p>Get interviews and guidance from top mentors around India</p>
+//           </div>
+//           <div className={styles.takeawayCard}>
+//             <BsCheck2Circle className={styles.Circle_Icon} />
+//             <h3>Project Portfolio</h3>
+//             <p>Build a job-ready profile with a dynamic portfolio</p>
+//           </div>
+//           <div className={styles.takeawayCard}>
+//             <BsCheck2Circle className={styles.Circle_Icon} />
+//             <h3>Certification</h3>
+//             <p>Renowned certificates for internship and course completion</p>
+//           </div>
+//           <div className={styles.takeawayCard}>
+//             <BsCheck2Circle className={styles.Circle_Icon} />
+//             <h3>Alumni Network</h3>
+//             <p>Leverage a high-impact alumni network of StackSkool</p>
+//           </div>
+//         </div>
+//         <div className={styles.imageWrapper}>
+//           <Image className={styles.imageweoffer}
+//            src={WeOfferImg}
+//             alt="Excited person"
+//           />
+//         </div>
+//       </section>
+
+//       {/* Get Certified with AIFHorizon */}
+//       <section className={styles.certificationSection}>
+//         <h2 className={styles.sectionTitle}>Get Certified with AIFHorizon</h2>
+//         <div className={styles.contentWrapper}>
+//           <div className={styles.textContent}>
+//             <ul>
+//               <li>
+//                 <strong>Start today</strong>
+//                 <br />
+//                 You are just 2 months away from cracking your dream company.
+//               </li>
+//               <li>
+//                 <strong>Coding is simple.</strong>
+//                 <br />
+//                 You just need the right guidance. Follow us and in just 2 months
+//                 you will be Job/Placement ready for Tech companies.
+//               </li>
+//             </ul>
+//             <button className={styles.ctaButton}>Internship Details</button>
+//           </div>
+//           <div className={styles.imageContent}>
+//             <img src="https://stackskool.com/wp-content/uploads/2024/07/Certificate.png" />
+//           </div>
+//         </div>
+//       </section>
+//       {/* // Program Benefit section */}
+//       <section className={styles.certificationSection}>
+//         <h2 className={styles.sectionTitle}>Program Benefit</h2>
+//         <div className={styles.contentWrapper}>
+//           <div className={styles.textContent}>
+//             <ul>
+//               <li>
+//                 <strong>Certification: </strong>
+//                 Earn a certificate upon completing the program.
+//               </li>
+//               <li>
+//                 <strong>Letter of Recommendation: </strong>
+//                 personalized recommendation letter from our co-founders.
+//               </li>
+//               <li>
+//                 <strong>Practical Projects: </strong>
+//                 Work on real-world projects with access to all necessary
+//                 resources and source codes.
+//               </li>
+//               <li>
+//                 <strong>Career Guidance: </strong>
+//                 Get expert advice and support from experienced mentors to
+//                 jumpstart your career in data analytics.
+//               </li>
+//               <li>
+//                 <strong>One-on-One Mentorship: </strong>
+//                 Benefit from personalized support and assistance for any queries
+//                 or issues.
+//               </li>
+//               <li>
+//                 <strong>Networking: </strong>
+//                 Connect with peers and industry experts to build your
+//                 professional network.
+//               </li>
+//             </ul>
+//             <button className={styles.ctaButton}>Enroll Now</button>
+//           </div>
+//           <div className={styles.imageContent}>
+//             <img src="https://stackskool.com/wp-content/uploads/2024/07/side-image-410x410.png" />
+//           </div>
+//         </div>
+//       </section>
+
+//       {/*  */}
+//       <h2 className="text-center text-3xl text-wrap font-bold mb-[-3rem] ">Learn New Skills Online With   <span className="bg-blue-800">Our Top Educators  </span> 
+//       </h2>
+//       <TopEducatorCarousel />
+//     </div>
+//   );
+// };
+
+// export default LandingPage;
+
+
+
+
+import React from 'react'
+
+const LandingPage = () => {
+  return (
+    <div>LandingPage</div>
+  )
+}
+
+export default LandingPage
