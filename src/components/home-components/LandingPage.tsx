@@ -64,7 +64,7 @@ const LandingPage = () => {
 
       {/* Intern with Internships & Courses */}
       <h2 className="text-3xl font-bold text-center mt-20 mb-3">
-        Intern with <span className="bg-blue-800 ">Internships & Courses</span>{" "}
+        Intern with <span className="bg-blue-800  ">Internships & Courses</span>{" "}
       </h2>
       <CourseCrads />
 
