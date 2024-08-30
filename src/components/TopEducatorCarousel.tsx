@@ -1,5 +1,7 @@
 "use client";
-
+import { useEffect } from 'react';
+import AOS from 'aos';
+import 'aos/dist/aos.css';
 import React from "react";
 import Slider from "react-slick";
 import "slick-carousel/slick/slick.css";
@@ -35,6 +37,11 @@ const data: CarouselData[] = [
 ];
 
 const TopEducatorCarousel: React.FC = () => {
+  useEffect(() => {
+    if (typeof window !== 'undefined') {
+      AOS.init({ duration: 1000 });
+    }
+  }, []);
   const settings = {
     infinite: true,
     speed: 500,
@@ -60,6 +67,7 @@ const TopEducatorCarousel: React.FC = () => {
                   width={200}
                   height={300}
                   className="h-full w-auto object-cover border-4 border-blue-700 rounded-lg" 
+                  data-aos="zoom-in" 
                 />
               </div>
             </div>

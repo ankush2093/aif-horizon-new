@@ -1,13 +1,21 @@
+import { useEffect } from 'react';
+import AOS from 'aos';
+import 'aos/dist/aos.css';
 import React from 'react'
 import { BsFillArrowUpRightCircleFill} from "react-icons/bs";
 import styles from '@/app/styles/courseCard.module.scss'
 
 const CourseCrads = () => {
+  useEffect(() => {
+    if (typeof window !== 'undefined') {
+      AOS.init({ duration: 1000 });
+    }
+  }, []);
   return (
    <>
      <section className={styles.CourseMainSection}>
        
-       <div className={styles.courseCard}>
+       <div className={styles.courseCard} data-aos="fade-right" data-aos-duration="1000" data-aos-offset="200">
          <div className={styles.courseText}>
            <h2>Full Stack Web Development</h2>
            <a href="#">
@@ -21,7 +29,7 @@ const CourseCrads = () => {
            className={styles.courseImage}
          />
        </div>
-       <div className={styles.courseCard}>
+       <div className={styles.courseCard} data-aos="fade-left">
          <div className={styles.courseText}>
            <h2>Data Analytics</h2>
 
@@ -36,7 +44,7 @@ const CourseCrads = () => {
            className={styles.courseImage}
          />
        </div>
-       <div className={styles.courseCard}>
+       <div className={styles.courseCard} data-aos="fade-right" data-aos-duration="1000" data-aos-offset="200">
          <div className={styles.courseText}>
            <h2>Python Internship</h2>
            <a href="#">
@@ -50,7 +58,7 @@ const CourseCrads = () => {
            className={styles.courseImage}
          />
        </div>
-       <div className={styles.courseCard}>
+       <div className={styles.courseCard} data-aos="fade-left">
          <div className={styles.courseText}>
            <h2>MERN Stack Development</h2>
            <a href="#">
@@ -65,7 +73,7 @@ const CourseCrads = () => {
          />
        </div>
 
-       <div className={styles.courseCard}>
+       <div className={styles.courseCard} data-aos="fade-right" data-aos-duration="1000" data-aos-offset="200">
          <div className={styles.courseText}>
            <h2>Digital Marketing</h2>
            <a href="#">
@@ -80,7 +88,7 @@ const CourseCrads = () => {
          />
        </div>
 
-       <div className={styles.courseCard}>
+       <div className={styles.courseCard} data-aos="fade-left">
          <div className={styles.courseText}>
            <h2>Digital Marketing</h2>
            <a href="#">
