@@ -45,28 +45,36 @@ const TopEducatorCarousel: React.FC = () => {
   const settings = {
     infinite: true,
     speed: 500,
-    slidesToShow: 3,
+    slidesToShow: 4,
     slidesToScroll: 1,
     autoplay: true,
     autoplaySpeed: 2000,
     arrows: false, // Disable default arrows
+    responsive: [
+      {
+        breakpoint: 767, // Mobile breakpoint (sm in Tailwind is 640px)
+        settings: {
+          slidesToShow: 2, // Show 1 slide on mobile
+        },
+      },
+    ],
   };
 
   
 
   return (
     <div className="w-full sm:w-3/4 m-auto">
-      <div className="mt-20">
+      <div className="mt-20 ">
         <Slider {...settings}>
           {data.map((d) => (
             <div key={d.name} className="h-auto text-white rounded-xl">
-              <div className="h-56 text-white flex justify-center items-center">
+              <div className="h-56 text-white flex justify-center items-center m-5">
                 <Image
                   src={d.img}
                   alt={d.name}
                   width={200}
                   height={300}
-                  className="h-full w-auto object-cover border-4 border-blue-700 rounded-lg" 
+                  className="h-full w-auto object-cover border-2 border-blue-700 rounded-lg" 
                   data-aos="zoom-in" 
                 />
               </div>
