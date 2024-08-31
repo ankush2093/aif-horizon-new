@@ -1,0 +1,159 @@
+// .ApplicationForm {
+//     display: flex;
+//     justify-content: space-between;
+//     background-color: rgba(187, 211, 255, 0.5); // 50% transparency
+//     border-radius: 20px;
+//     padding: 2rem;
+//     box-shadow: 0px 4px 15px rgba(0, 0, 0, 0.1);
+//     margin: 6rem;
+  
+//     // Form styling
+//     form {
+//       width: 100%;
+  
+//       // Input fields
+//       input {
+//         width: 100%;
+//         padding: 0.75rem;
+//         margin-bottom: 1rem;
+//         border: 1px solid #ccc;
+//         border-radius: 8px;
+//         font-size: 16px;
+//       }
+  
+//       // Buttons
+//       .buttonWrapper {
+//         display: flex;
+//         justify-content: space-between;
+  
+//         button {
+//           height: 3rem;
+//           width: 48%; // Each button takes up half the width with some space between
+//           border-radius: 8px;
+//           font-size: 16px;
+//           cursor: pointer;
+//           margin-bottom: 1rem;
+  
+//           &.register {
+//             background-color: #0066d4;
+//             color: #fff;
+//           }
+  
+//           &.login {
+//             background-color: #e66c6c;
+//             color: #000;
+//           }
+//         }
+//       }
+//     }
+  
+//     // Image section
+//     .imageContainer {
+//       display: flex;
+//       justify-content: center;
+//       align-items: center;
+  
+//       img {
+//         max-width: 100%;
+//         height: auto;
+//       }
+//     }
+  
+//     @media (max-width: 767px) {
+//       flex-direction: column;
+//       padding: 1rem;
+//       margin: 1rem; // Adjusted margin for mobile view
+  
+//       .imageContainer {
+//         display: none !important;
+//       }
+  
+//       form {
+//         width: 100%;
+//       }
+//     }
+//   }
+
+.ApplicationForm {
+  display: flex;
+  justify-content: space-between;
+  background-color: rgba(187, 211, 255, 0.5); /* 50% transparency */
+  border-radius: 20px;
+  padding: 2rem;
+  box-shadow: 0px 4px 15px rgba(0, 0, 0, 0.1);
+  margin: 6rem;
+
+  /* Form styling */
+  form {
+    width: 100%;
+
+    /* Input fields */
+    input {
+      width: 100%;
+      padding: 0.75rem;
+      margin-bottom: 1rem;
+      border: 1px solid #ccc;
+      border-radius: 8px;
+      font-size: 16px;
+    }
+
+    /* Buttons */
+    .buttonContainer {
+      display: flex;
+      justify-content: space-between;
+     
+    }
+
+    button {
+      height: 3rem;
+      width: 38%; /* Each button takes up half the width with some margin */
+      border-radius: 8px;
+      font-size: 16px;
+      cursor: pointer;
+      text-align: center;
+      margin: 0.2rem;
+      
+
+      &.register {
+        background-color: #0066d4;
+        color: #fff;
+      }
+
+      &.login {
+        background-color: #f5ecec;
+        color: #000;
+      }
+    }
+  }
+
+  /* Image section */
+  .imageContainer {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin-left: 2rem;
+  }
+
+  img {
+    max-width: 100%;
+    height: auto;
+  }
+
+  @media (max-width: 767px) {
+    flex-direction: column;
+    padding: 1rem;
+    margin: 1rem; /* Adjusted margin for mobile view */
+
+    .imageContainer {
+      display: none;
+    }
+
+    form {
+      width: 100%;
+    }
+
+    .buttonContainer {
+      flex-direction: row;
+    }
+  }
+}

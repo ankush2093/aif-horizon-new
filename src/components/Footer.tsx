@@ -7,13 +7,13 @@ const Footer = () => {
       <footer
         style={{
           // backgroundImage: 'url("/assets/web-img/footer-bg.jpg")',
-         backgroundColor:"rgba(187, 211, 255, 0.5)",
-          backgroundSize: "cover",
+        //  backgroundColor:"rgba(187, 211, 255, 0.5)",
+          // backgroundSize: "cover",
           backgroundPosition: "center",
           width: "100%",
           height: "auto",
         }}
-        className="p-11"
+        className="p-11 bg-blue-950"
       >
         <div className="mx-6 py-10 text-left">
           <div className="grid gap-8 md:grid-cols-2 lg:grid-cols-4">
@@ -21,7 +21,7 @@ const Footer = () => {
             <div>
               <h6
                 style={{
-                  color: "#0e2c53",
+                  color: "green",
                   fontWeight: "600",
                   fontFamily: "sans-serif",
                 }}
@@ -68,7 +68,7 @@ const Footer = () => {
             <div className="mx-6">
               <h6
                 style={{
-                  color: "#0e2c53",
+                  color: "green",
                   fontWeight: "600",
                   fontFamily: "sans-serif",
                 }}
@@ -118,7 +118,7 @@ const Footer = () => {
             <div>
               <h6
                 style={{
-                  color: "#0e2c53",
+                  color: "green",
                   fontWeight: "600",
                   fontFamily: "sans-serif",
                 }}
@@ -171,7 +171,7 @@ const Footer = () => {
             <div className="text-black">
               <h6
                 style={{
-                  color: "#0e2c53",
+                  color: "green",
                   fontWeight: "600",
                   fontFamily: "sans-serif",
                 }}

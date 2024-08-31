@@ -213,6 +213,8 @@ import CourseCrads from "./CourseCrads";
 import TopEducatorCarousel from "../TopEducatorCarousel";
 import OurStudentsRatingCarousel from "./OurStudentsRatingCarousel";
 import GotPlacedStudentBanner from "../../../public/images/GotPlacedStudentBanner.jpg";
+import RegisterForm from "../RegisterForm";
+import { FAQAccordion } from "../ FAQAccordion";
 
 const LandingPage = () => {
   useEffect(() => {
@@ -251,8 +253,6 @@ const LandingPage = () => {
             src="https://stackskool.com/wp-content/uploads/2024/05/Header-left-image.png"
             alt="Internship"
           />
-
-          
 
           <button className={styles.buttonRegister_mobile_mobile_view}>
             Register for Internship
@@ -530,7 +530,21 @@ const LandingPage = () => {
           />
         </div>
       </section>
+
+      {/*INDIA'S MOST LOVED LEARNING COMMUNITY ❤️ Banner  */}
+      <section className={styles.CommunityBannerDiv}>
+        <div>
+          <p>INDIA'S MOST LOVED LEARNING COMMUNITY ❤️</p>
+        </div>
+        <button>Subscribe Now</button>
+      </section>
+      {/* Internship for Students –   Application Form   */}
+        <RegisterForm/>
+
+        {/* Faq Section */}
+        <FAQAccordion/>
     </div>
+
   );
 };
 

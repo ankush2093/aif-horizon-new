@@ -8,10 +8,10 @@ const Navbar = () => {
   const [nav, setNav] = useState(false);
 
   return (
-    <header className="bg-blue-800 shadow-md fixed top-0 w-full z-50">
+    <header className="bg-blue-950 shadow-md fixed top-0 w-full z-50">
       <div className="container mx-auto flex justify-between items-center py-4 px-6">
         <div className="flex items-center">
-          <div className="relative w-44 h-11 mr-4">
+          <div className="relative min-w-48 h-14 mr-4">
             <Image
               src="/assets/web-img/logo.png"
               alt="School Logo"
@@ -109,7 +109,7 @@ const Navbar = () => {
         {nav && (
           <nav
             style={{ marginTop: "-0.3rem" }}
-            className="md:hidden absolute top-20 left-0 w-full bg-green-300 flex flex-col items-start shadow-md z-10"
+            className="md:hidden absolute top-20 left-0 w-full bg-blue-950 flex flex-col items-start shadow-md z-10"
           >
             <Link href="/" passHref>
               <div

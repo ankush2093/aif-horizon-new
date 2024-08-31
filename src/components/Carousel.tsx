@@ -159,9 +159,10 @@ export function CarouselFunc() {
             <Image
               src={image.src}
               alt={image.alt}
-              className="h-9 sm:h-14 object-contain w-full"
+              className="h-10 sm:h-14 object-contain w-full"
               width={300}
               height={500}
+              style={{ objectFit: "contain" }}
             />
           </CarouselItem>
         ))}
