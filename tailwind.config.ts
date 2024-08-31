@@ -118,7 +118,7 @@ const config: Config = {
   prefix: "",
   theme: {
     container: {
-      center: true, // Use boolean true instead of string 'true'
+      center: true, // Corrected to boolean true
       padding: '2rem',
       screens: {
         '2xl': '1400px',
