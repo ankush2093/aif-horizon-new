@@ -252,12 +252,7 @@ const LandingPage = () => {
             alt="Internship"
           />
 
-          {/* <Image
-      src="https://stackskool.com/wp-content/uploads/2024/05/Header-left-image.png"
-      alt="Internship"
-      width={800}
-      height={500}
-    /> */}
+          
 
           <button className={styles.buttonRegister_mobile_mobile_view}>
             Register for Internship

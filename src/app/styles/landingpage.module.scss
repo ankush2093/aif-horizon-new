@@ -9,17 +9,14 @@
   }
 }
 
-// .block {
-//   animation: appear linear;
-//   animation-timeline: view();
-//   animation-range: entry 0% cover 40%;
-// }
 
 
 
 .main{
   font-family: "Poppins", Sans-serif; 
   color: white;
+  //  overflow-y: hidden;
+  overflow-x: hidden;
 }
 
 
@@ -99,11 +96,11 @@
 
 // caraswal
 .curusal_div {
-  // background-color: white;
-  // background-color: rgba(187, 211, 255, 0.5);
-  background: transparent;
+    // background-color: white;
+  background-color: rgba(187, 211, 255, 0.5); // 50% transparency
+  // background: transparent;
   border-radius: 20px;
-  margin: 3rem;
+  margin: 6rem;
 }
 
 .curusalHeading {
@@ -322,3 +319,5 @@
   background-color: rgba(187, 211, 255, 0.5); // 50% transparency
   margin-bottom: 2rem;
 }
+
+
