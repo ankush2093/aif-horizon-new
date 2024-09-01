@@ -1,0 +1,252 @@
+
+.CommunityBannerDiv {
+    background-color: rgba(187, 211, 255, 0.5); // 50% transparency
+    margin-top: 6rem;
+    margin-bottom: 3rem;
+    border-radius: 20px;
+    align-items: center;
+    text-align: center;
+    height: 300px;
+    padding-top: 3rem;
+    margin: 6rem;
+
+    h2 {
+        font-size: 2rem;
+        font-weight: bolder;
+    }
+
+    button {
+        display: inline-flex; /* Ensure content aligns horizontally */
+        align-items: center; /* Vertically center the icon and text */
+        justify-content: center; /* Center the content horizontally */
+        height: 3rem;
+        background-color: black;
+        border: 1px solid white;
+        width: 8rem;
+        border-radius: 10px;
+        font-size: 13px;
+        margin-top: 0.8rem;
+        margin: 1rem;
+
+        svg { /* Targeting the icon specifically */
+            margin-left: 0.5rem; /* Add some space between text and icon */
+            font-size: 1.2rem; /* Adjust icon size */
+        }
+    }
+
+    button:nth-of-type(2) {
+        background-color: white;
+        color: black;
+        border: 2px solid black;
+    }
+
+    @media (max-width: 767px) {
+        margin: 1rem;
+        margin-top: 2.8rem;
+        height: 280px;
+        padding-top: 2rem;
+
+        h2 {
+            font-size: 24px;
+        }
+
+        button {
+            height: 2.5rem;
+            margin-top: 2rem;
+        }
+    }
+}
+
+// {/*  Why Choose StackSkool Internship Program?*/}
+.certificationSection {
+    padding: 40px;
+    background-color: rgba(187, 211, 255, 0.5); // 50% transparency
+    border-radius: 20px;
+    text-align: center;
+    margin: 6rem;
+  
+  
+    .sectionTitle {
+      font-size: 2rem;
+      color: white;
+      margin-bottom: 10px;
+      font-weight: bolder;
+      line-height: 1.6cap;
+      margin-bottom: 2rem;
+    }
+  
+    .contentWrapper {
+      display: flex;
+      flex-direction: row;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      background-color: #bbd3ff;
+      padding: 20px;
+      border-radius: 30px;
+  
+      .textContent {
+        flex: 1 1 40%;
+        text-align: left;
+        color: black;
+        padding: 50px;
+  
+        ul {
+          list-style: none;
+          padding: 0;
+  
+          li {
+            font-size: 1rem;
+            margin-bottom: 10px;
+            line-height: 1.5;
+            list-style-type: disc;
+  
+            strong {
+              font-weight: bold;
+            }
+          }
+        }
+  
+        .ctaButton {
+          background-color: #0046b8;
+          color: white;
+          border: none;
+          padding: 10px 20px;
+          border-radius: 5px;
+          cursor: pointer;
+          margin-top: 20px;
+        }
+      }
+  
+      .imageContent {
+        flex: 1 1 40%;
+        text-align: right;
+  
+        img {
+          max-width: 100%;
+          height: auto;
+          border-radius: 10px;
+          user-select: none;
+          -webkit-user-drag: none;
+        }
+      }
+    }
+  
+    @media screen and (max-width: 768px) {
+      .contentWrapper {
+        flex-direction: column;
+        margin: -1rem;
+  
+  
+        .textContent,
+        .imageContent {
+          flex: 1 1 100%;
+          text-align: center;
+        }
+  
+        .textContent {
+          margin-bottom: 20px;
+          padding: 20px;
+          text-align: left;
+        }
+      }
+  
+      margin: 1rem;
+  
+    }
+  }
+
+
+//   new
+.KeyTakeawaysSection {
+    display: flex;
+    flex-wrap: wrap;
+    // background-color: #BBD3FF;
+    background-color: rgba(187, 211, 255, 0.5); // 50% transparency
+    padding: 20px;
+    border-radius: 30px;
+    justify-content: space-between;
+    align-items: center;
+    margin-left: 6rem;
+    margin-right: 6rem;
+  
+  
+  
+  
+    .takeawayItems {
+      display: grid;
+      grid-template-columns: repeat(2, 1fr);
+      gap: 20px;
+      flex: 1;
+  
+      @media (max-width: 768px) {
+        grid-template-columns: 1fr;
+  
+      }
+  
+      .takeawayCard {
+        background-color: #E8F0FF;
+        padding: 20px;
+        border-radius: 20px;
+        box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+  
+  
+        h3 {
+          font-size: 20px;
+          margin-bottom: 10px;
+          color: #1d2a7a;
+          margin-left: 3rem;
+          font-weight: bolder;
+          // font-family: "Poppins", Sans-serif;
+        }
+  
+        p {
+          font-size: 13px;
+          color: #444;
+          margin-left: 3rem;
+          // font-family: "Poppins", Sans-serif;
+  
+        }
+      }
+    }
+  
+    .imageWrapper {
+      flex: 0 0 40%;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+  
+      .imageweoffer {
+        max-width: 80%;
+        border-radius: 20px;
+        user-select: none;
+        -webkit-user-drag: none;
+      }
+  
+      @media (max-width: 768px) {
+        display: none;
+      }
+  
+      @media (max-width: 853px) {
+        display: none;
+      }
+    }
+  
+    @media (max-width: 768px) {
+      padding: 20px;
+      border-radius: 20px;
+    }
+  
+    @media (max-width: 768px) {
+      margin-left: 1rem;
+      margin-right: 1rem;
+    }
+  
+    .Circle_Icon {
+      font-weight: 900;
+      font-size: 40px;
+      color: rgb(15, 15, 229);
+      position: absolute;
+  
+    }
+  }

@@ -215,6 +215,8 @@ import OurStudentsRatingCarousel from "./OurStudentsRatingCarousel";
 import GotPlacedStudentBanner from "../../../public/images/GotPlacedStudentBanner.jpg";
 import RegisterForm from "../RegisterForm";
 import { FAQAccordion } from "../ FAQAccordion";
+import Link from "next/link";
+import HomeHero from '../../../public/images/homeHero.png'
 
 const LandingPage = () => {
   useEffect(() => {
@@ -225,7 +227,7 @@ const LandingPage = () => {
   return (
     <div className={styles.main}>
       {/* Front Page */}
-      <div className={styles.container}>
+      {/* <div className={styles.container}>
         <div className={styles.content}>
           <h2>
             Intern with <span className={styles.headingspan}>AIFHorizon</span>
@@ -258,7 +260,40 @@ const LandingPage = () => {
             Register for Internship
           </button>
         </div>
-      </div>
+      </div> */}
+
+<div className=" text-white min-h-screen flex flex-col">
+      <main className="flex-1 flex items-center justify-center px-4 md:px-6 p-20 md:py-32">
+        <div className="max-w-5xl mx-auto grid md:grid-cols-2 gap-8 md:gap-16">
+          <div className="space-y-4 md:space-y-6">
+            <h1 className="text-4xl md:text-6xl font-bold tracking-tight">
+              Unlock Your Potential with Our Internship Program
+            </h1>
+            <p className="text-lg md:text-xl text-gray-300">
+              Gain invaluable experience, build your skills, and jumpstart your career with our competitive internship
+              opportunities.
+            </p>
+            <Link
+              href="#"
+              className="inline-flex items-center justify-center rounded-md bg-[#0070f3] px-6 py-3 text-base font-medium text-white shadow-sm transition-colors hover:bg-[#0055b1] focus:outline-none focus:ring-2 focus:ring-[#0070f3] focus:ring-offset-2"
+              prefetch={false}
+            >
+              Apply Now
+            </Link>
+          </div>
+          <div className="">
+            <Image
+              src={HomeHero}
+              width="600"
+              height="600"
+              alt="Internship"
+              className=" object-cover"
+              style={{ aspectRatio: "600/400", objectFit: "cover" }}
+            />
+          </div>
+        </div>
+      </main>
+    </div>
 
       {/* Crousal */}
       <div
