@@ -284,7 +284,7 @@ const Navbar = () => {
             </Link>
             {dropdown && (
               <div className="absolute top-full mt-2 py-2 w-48 bg-white rounded-md shadow-lg">
-                <Link href="/internship1" passHref>
+                <Link href="/course" passHref>
                   <div className="px-4 py-2 text-sm text-gray-800 hover:bg-gray-200">
                     Internship 1
                   </div>
@@ -411,7 +411,7 @@ const Navbar = () => {
 
               {dropdown && (
                 <div className="absolute top-full mt-2 py-2 w-48 bg-white rounded-md shadow-lg">
-                  <Link href="/internship1" passHref>
+                  <Link href="/course" passHref>
                     <div className="px-4 py-2 text-sm text-gray-800 hover:bg-gray-200">
                       Internship 1
                     </div>

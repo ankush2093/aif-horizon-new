@@ -2,8 +2,9 @@ import React from "react";
 import styles from "@/app/styles/internShips.module.scss";
 import { MdKeyboardArrowRight } from "react-icons/md";
 import { BsCheck2Circle } from "react-icons/bs";
-import { Accordion } from "@radix-ui/react-accordion";
 import { FAQAccordion } from "@/components/ FAQAccordion";
+import { Button } from "@/components/ui/button";
+import { Link } from "lucide-react";
 
 const Internships = () => {
   return (
