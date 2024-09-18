@@ -217,6 +217,7 @@ import RegisterForm from "../RegisterForm";
 import { FAQAccordion } from "../ FAQAccordion";
 import Link from "next/link";
 import HomeHero from '../../../public/images/homeHero.png'
+import ProductMain from "../ProductMain";
 
 const LandingPage = () => {
   useEffect(() => {
@@ -315,7 +316,8 @@ const LandingPage = () => {
       >
         Intern with <span className="bg-blue-800 ">Internships & Courses</span>{" "}
       </h2>
-      <CourseCrads />
+      {/* <CourseCrads /> */}
+      <ProductMain/>
 
       {/*Key Takeaways we offer section  */}
       <div
